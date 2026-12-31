@@ -7,3 +7,58 @@ scripts etl python/movie_dashboard/node_modules/
 scripts etl python/movie_dashboard/dist/
 scripts etl python/movie_dashboard/public/data/monthly_movie_plan.json
 scripts etl python/movie_dashboard/public/data/letterboxd_history.json
+build/
+dist/
+data/
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+
+# Estado de ejecuciones y archivos temporales de Excel
+.job_finder_state.json
+.llamados_state.json
+salida-llamados/logs-programacion/
+~$*.xlsx
+~$*.xls*
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Hojas de cálculo
+*.[xX][lL][sS]*
+*.[oO][dD][sS]
+
+# Cachés
+*[cC][aA][cC][hH][eE]*/
+.ipynb_checkpoints/
+
+# Archivos comprimidos
+*.[zZ][iI][pP]
+*.[rR][aA][rR]
+*.[7][zZ]
+*.[tT][aA][rR]
+*.[gG][zZ]
+*.[bB][zZ]2
+*.[xX][zZ]
+*.[tT][gG][zZ]
+*.[zZ][sS][tT]
+
+# Carpetas cuyo nombre contiene «data»
+*[dD][aA][tT][aA]*/
+
+# Documentos
+*.[pP][dD][fF]
+*.[dD][oO][cC]
+*.[dD][oO][cC][xX]
+*.[oO][dD][tT]
+*.[rR][tT][fF]
+*.[pP][pP][tT]
+*.[pP][pP][tT][xX]
+*.[oO][dD][pP]
